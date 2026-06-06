@@ -1,0 +1,29 @@
+name: hayluz
+description: Mapa comunitario para reportar idas de luz en Venezuela.
+publish_to: "none"
+version: 1.0.0+14
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.3
+  share_plus: ^10.1.2
+  path_provider: ^2.1.5
+  firebase_core: ^4.9.0
+  cloud_firestore: ^6.4.1
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon.png
+    - assets/splash.png
+    - assets/panafix-logo.png
